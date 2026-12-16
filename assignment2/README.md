@@ -27,3 +27,6 @@ mongosh < assignment2/setup.js
 mongosh < assignment2/queries.js
 ```
 The loader drops and recreates only bdma_assignment2.
+
+## AI-use disclosure
+[Student to complete this statement before submission, as required by the course policy.]
