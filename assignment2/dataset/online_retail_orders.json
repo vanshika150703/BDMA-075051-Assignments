@@ -1,0 +1,782 @@
+{
+  "dataset_name": "Synthetic Online Retail Orders",
+  "created_by": "Vanshika Gupta",
+  "roll_number": "075051",
+  "source_and_license": "Original synthetic records generated for this assignment; no third-party data or personal data. No external licence applies. Not real business observations.",
+  "period": "2026-01-01 to 2026-02-01",
+  "record_meaning": "One document in orders represents one completed fictional customer order; line items are embedded.",
+  "customers": [
+    {
+      "_id": "C001",
+      "customer_name": "Customer 1",
+      "signup_date": "2026-01-01"
+    },
+    {
+      "_id": "C002",
+      "customer_name": "Customer 2",
+      "signup_date": "2026-01-02"
+    },
+    {
+      "_id": "C003",
+      "customer_name": "Customer 3",
+      "signup_date": "2026-01-03"
+    },
+    {
+      "_id": "C004",
+      "customer_name": "Customer 4",
+      "signup_date": "2026-01-04"
+    },
+    {
+      "_id": "C005",
+      "customer_name": "Customer 5",
+      "signup_date": "2026-01-05"
+    },
+    {
+      "_id": "C006",
+      "customer_name": "Customer 6",
+      "signup_date": "2026-01-06"
+    },
+    {
+      "_id": "C007",
+      "customer_name": "Customer 7",
+      "signup_date": "2026-01-07"
+    },
+    {
+      "_id": "C008",
+      "customer_name": "Customer 8",
+      "signup_date": "2026-01-08"
+    },
+    {
+      "_id": "C009",
+      "customer_name": "Customer 9",
+      "signup_date": "2026-01-09"
+    },
+    {
+      "_id": "C010",
+      "customer_name": "Customer 10",
+      "signup_date": "2026-01-10"
+    },
+    {
+      "_id": "C011",
+      "customer_name": "Customer 11",
+      "signup_date": "2026-01-11"
+    },
+    {
+      "_id": "C012",
+      "customer_name": "Customer 12",
+      "signup_date": "2026-01-12"
+    }
+  ],
+  "products": [
+    {
+      "_id": "PR01",
+      "name": "Wireless Mouse",
+      "category": "Electronics",
+      "unit_price": 799
+    },
+    {
+      "_id": "PR02",
+      "name": "Notebook Set",
+      "category": "Stationery",
+      "unit_price": 249
+    },
+    {
+      "_id": "PR03",
+      "name": "Steel Bottle",
+      "category": "Home & Living",
+      "unit_price": 499
+    },
+    {
+      "_id": "PR04",
+      "name": "USB-C Hub",
+      "category": "Electronics",
+      "unit_price": 1499
+    },
+    {
+      "_id": "PR05",
+      "name": "Desk Organizer",
+      "category": "Home & Living",
+      "unit_price": 599
+    },
+    {
+      "_id": "PR06",
+      "name": "Exam Planner",
+      "category": "Stationery",
+      "unit_price": 199
+    }
+  ],
+  "orders": [
+    {
+      "_id": "ORD001",
+      "customer_id": "C001",
+      "order_date": "2026-01-01T00:00:00.000Z",
+      "region": "North",
+      "channel": "Website",
+      "status": "delivered",
+      "promised_delivery_days": 3,
+      "actual_delivery_days": 4,
+      "delivery_late": true,
+      "items": [
+        {
+          "product_id": "PR01",
+          "product_name": "Wireless Mouse",
+          "category": "Electronics",
+          "quantity": 2,
+          "unit_price": 799
+        }
+      ],
+      "order_revenue": 1598
+    },
+    {
+      "_id": "ORD002",
+      "customer_id": "C002",
+      "order_date": "2026-01-02T00:00:00.000Z",
+      "region": "West",
+      "channel": "Mobile App",
+      "status": "delivered",
+      "promised_delivery_days": 4,
+      "actual_delivery_days": 3,
+      "delivery_late": false,
+      "items": [
+        {
+          "product_id": "PR06",
+          "product_name": "Exam Planner",
+          "category": "Stationery",
+          "quantity": 1,
+          "unit_price": 199
+        }
+      ],
+      "order_revenue": 199
+    },
+    {
+      "_id": "ORD003",
+      "customer_id": "C003",
+      "order_date": "2026-01-03T00:00:00.000Z",
+      "region": "East",
+      "channel": "Website",
+      "status": "delivered",
+      "promised_delivery_days": 5,
+      "actual_delivery_days": 8,
+      "delivery_late": true,
+      "items": [
+        {
+          "product_id": "PR05",
+          "product_name": "Desk Organizer",
+          "category": "Home & Living",
+          "quantity": 1,
+          "unit_price": 599
+        }
+      ],
+      "order_revenue": 599
+    },
+    {
+      "_id": "ORD004",
+      "customer_id": "C004",
+      "order_date": "2026-01-04T00:00:00.000Z",
+      "region": "South",
+      "channel": "Mobile App",
+      "status": "delivered",
+      "promised_delivery_days": 3,
+      "actual_delivery_days": 2,
+      "delivery_late": false,
+      "items": [
+        {
+          "product_id": "PR05",
+          "product_name": "Desk Organizer",
+          "category": "Home & Living",
+          "quantity": 1,
+          "unit_price": 599
+        }
+      ],
+      "order_revenue": 599
+    },
+    {
+      "_id": "ORD005",
+      "customer_id": "C005",
+      "order_date": "2026-01-05T00:00:00.000Z",
+      "region": "South",
+      "channel": "Website",
+      "status": "delivered",
+      "promised_delivery_days": 4,
+      "actual_delivery_days": 4,
+      "delivery_late": false,
+      "items": [
+        {
+          "product_id": "PR04",
+          "product_name": "USB-C Hub",
+          "category": "Electronics",
+          "quantity": 2,
+          "unit_price": 1499
+        }
+      ],
+      "order_revenue": 2998
+    },
+    {
+      "_id": "ORD006",
+      "customer_id": "C006",
+      "order_date": "2026-01-06T00:00:00.000Z",
+      "region": "North",
+      "channel": "Mobile App",
+      "status": "delivered",
+      "promised_delivery_days": 5,
+      "actual_delivery_days": 8,
+      "delivery_late": true,
+      "items": [
+        {
+          "product_id": "PR03",
+          "product_name": "Steel Bottle",
+          "category": "Home & Living",
+          "quantity": 1,
+          "unit_price": 499
+        }
+      ],
+      "order_revenue": 499
+    },
+    {
+      "_id": "ORD007",
+      "customer_id": "C007",
+      "order_date": "2026-01-07T00:00:00.000Z",
+      "region": "West",
+      "channel": "Website",
+      "status": "delivered",
+      "promised_delivery_days": 3,
+      "actual_delivery_days": 3,
+      "delivery_late": false,
+      "items": [
+        {
+          "product_id": "PR03",
+          "product_name": "Steel Bottle",
+          "category": "Home & Living",
+          "quantity": 1,
+          "unit_price": 499
+        }
+      ],
+      "order_revenue": 499
+    },
+    {
+      "_id": "ORD008",
+      "customer_id": "C008",
+      "order_date": "2026-01-08T00:00:00.000Z",
+      "region": "East",
+      "channel": "Mobile App",
+      "status": "delivered",
+      "promised_delivery_days": 4,
+      "actual_delivery_days": 3,
+      "delivery_late": false,
+      "items": [
+        {
+          "product_id": "PR02",
+          "product_name": "Notebook Set",
+          "category": "Stationery",
+          "quantity": 1,
+          "unit_price": 249
+        }
+      ],
+      "order_revenue": 249
+    },
+    {
+      "_id": "ORD009",
+      "customer_id": "C009",
+      "order_date": "2026-01-09T00:00:00.000Z",
+      "region": "East",
+      "channel": "Website",
+      "status": "delivered",
+      "promised_delivery_days": 5,
+      "actual_delivery_days": 8,
+      "delivery_late": true,
+      "items": [
+        {
+          "product_id": "PR01",
+          "product_name": "Wireless Mouse",
+          "category": "Electronics",
+          "quantity": 2,
+          "unit_price": 799
+        }
+      ],
+      "order_revenue": 1598
+    },
+    {
+      "_id": "ORD010",
+      "customer_id": "C010",
+      "order_date": "2026-01-10T00:00:00.000Z",
+      "region": "South",
+      "channel": "Mobile App",
+      "status": "delivered",
+      "promised_delivery_days": 3,
+      "actual_delivery_days": 2,
+      "delivery_late": false,
+      "items": [
+        {
+          "product_id": "PR01",
+          "product_name": "Wireless Mouse",
+          "category": "Electronics",
+          "quantity": 1,
+          "unit_price": 799
+        }
+      ],
+      "order_revenue": 799
+    },
+    {
+      "_id": "ORD011",
+      "customer_id": "C011",
+      "order_date": "2026-01-11T00:00:00.000Z",
+      "region": "North",
+      "channel": "Website",
+      "status": "delivered",
+      "promised_delivery_days": 4,
+      "actual_delivery_days": 4,
+      "delivery_late": false,
+      "items": [
+        {
+          "product_id": "PR06",
+          "product_name": "Exam Planner",
+          "category": "Stationery",
+          "quantity": 1,
+          "unit_price": 199
+        }
+      ],
+      "order_revenue": 199
+    },
+    {
+      "_id": "ORD012",
+      "customer_id": "C012",
+      "order_date": "2026-01-12T00:00:00.000Z",
+      "region": "West",
+      "channel": "Mobile App",
+      "status": "delivered",
+      "promised_delivery_days": 5,
+      "actual_delivery_days": 8,
+      "delivery_late": true,
+      "items": [
+        {
+          "product_id": "PR05",
+          "product_name": "Desk Organizer",
+          "category": "Home & Living",
+          "quantity": 1,
+          "unit_price": 599
+        }
+      ],
+      "order_revenue": 599
+    },
+    {
+      "_id": "ORD013",
+      "customer_id": "C001",
+      "order_date": "2026-01-13T00:00:00.000Z",
+      "region": "West",
+      "channel": "Website",
+      "status": "delivered",
+      "promised_delivery_days": 3,
+      "actual_delivery_days": 3,
+      "delivery_late": false,
+      "items": [
+        {
+          "product_id": "PR05",
+          "product_name": "Desk Organizer",
+          "category": "Home & Living",
+          "quantity": 2,
+          "unit_price": 599
+        }
+      ],
+      "order_revenue": 1198
+    },
+    {
+      "_id": "ORD014",
+      "customer_id": "C002",
+      "order_date": "2026-01-14T00:00:00.000Z",
+      "region": "East",
+      "channel": "Mobile App",
+      "status": "delivered",
+      "promised_delivery_days": 4,
+      "actual_delivery_days": 6,
+      "delivery_late": true,
+      "items": [
+        {
+          "product_id": "PR04",
+          "product_name": "USB-C Hub",
+          "category": "Electronics",
+          "quantity": 1,
+          "unit_price": 1499
+        }
+      ],
+      "order_revenue": 1499
+    },
+    {
+      "_id": "ORD015",
+      "customer_id": "C003",
+      "order_date": "2026-01-15T00:00:00.000Z",
+      "region": "South",
+      "channel": "Website",
+      "status": "delivered",
+      "promised_delivery_days": 5,
+      "actual_delivery_days": 5,
+      "delivery_late": false,
+      "items": [
+        {
+          "product_id": "PR03",
+          "product_name": "Steel Bottle",
+          "category": "Home & Living",
+          "quantity": 1,
+          "unit_price": 499
+        }
+      ],
+      "order_revenue": 499
+    },
+    {
+      "_id": "ORD016",
+      "customer_id": "C004",
+      "order_date": "2026-01-16T00:00:00.000Z",
+      "region": "North",
+      "channel": "Mobile App",
+      "status": "delivered",
+      "promised_delivery_days": 3,
+      "actual_delivery_days": 2,
+      "delivery_late": false,
+      "items": [
+        {
+          "product_id": "PR03",
+          "product_name": "Steel Bottle",
+          "category": "Home & Living",
+          "quantity": 1,
+          "unit_price": 499
+        }
+      ],
+      "order_revenue": 499
+    },
+    {
+      "_id": "ORD017",
+      "customer_id": "C005",
+      "order_date": "2026-01-17T00:00:00.000Z",
+      "region": "North",
+      "channel": "Website",
+      "status": "delivered",
+      "promised_delivery_days": 4,
+      "actual_delivery_days": 6,
+      "delivery_late": true,
+      "items": [
+        {
+          "product_id": "PR02",
+          "product_name": "Notebook Set",
+          "category": "Stationery",
+          "quantity": 2,
+          "unit_price": 249
+        }
+      ],
+      "order_revenue": 498
+    },
+    {
+      "_id": "ORD018",
+      "customer_id": "C006",
+      "order_date": "2026-01-18T00:00:00.000Z",
+      "region": "West",
+      "channel": "Mobile App",
+      "status": "delivered",
+      "promised_delivery_days": 5,
+      "actual_delivery_days": 4,
+      "delivery_late": false,
+      "items": [
+        {
+          "product_id": "PR01",
+          "product_name": "Wireless Mouse",
+          "category": "Electronics",
+          "quantity": 1,
+          "unit_price": 799
+        }
+      ],
+      "order_revenue": 799
+    },
+    {
+      "_id": "ORD019",
+      "customer_id": "C007",
+      "order_date": "2026-01-19T00:00:00.000Z",
+      "region": "East",
+      "channel": "Website",
+      "status": "delivered",
+      "promised_delivery_days": 3,
+      "actual_delivery_days": 3,
+      "delivery_late": false,
+      "items": [
+        {
+          "product_id": "PR01",
+          "product_name": "Wireless Mouse",
+          "category": "Electronics",
+          "quantity": 1,
+          "unit_price": 799
+        }
+      ],
+      "order_revenue": 799
+    },
+    {
+      "_id": "ORD020",
+      "customer_id": "C008",
+      "order_date": "2026-01-20T00:00:00.000Z",
+      "region": "South",
+      "channel": "Mobile App",
+      "status": "delivered",
+      "promised_delivery_days": 4,
+      "actual_delivery_days": 6,
+      "delivery_late": true,
+      "items": [
+        {
+          "product_id": "PR06",
+          "product_name": "Exam Planner",
+          "category": "Stationery",
+          "quantity": 1,
+          "unit_price": 199
+        }
+      ],
+      "order_revenue": 199
+    },
+    {
+      "_id": "ORD021",
+      "customer_id": "C009",
+      "order_date": "2026-01-21T00:00:00.000Z",
+      "region": "South",
+      "channel": "Website",
+      "status": "delivered",
+      "promised_delivery_days": 5,
+      "actual_delivery_days": 5,
+      "delivery_late": false,
+      "items": [
+        {
+          "product_id": "PR05",
+          "product_name": "Desk Organizer",
+          "category": "Home & Living",
+          "quantity": 2,
+          "unit_price": 599
+        }
+      ],
+      "order_revenue": 1198
+    },
+    {
+      "_id": "ORD022",
+      "customer_id": "C010",
+      "order_date": "2026-01-22T00:00:00.000Z",
+      "region": "North",
+      "channel": "Mobile App",
+      "status": "delivered",
+      "promised_delivery_days": 3,
+      "actual_delivery_days": 2,
+      "delivery_late": false,
+      "items": [
+        {
+          "product_id": "PR05",
+          "product_name": "Desk Organizer",
+          "category": "Home & Living",
+          "quantity": 1,
+          "unit_price": 599
+        }
+      ],
+      "order_revenue": 599
+    },
+    {
+      "_id": "ORD023",
+      "customer_id": "C011",
+      "order_date": "2026-01-23T00:00:00.000Z",
+      "region": "West",
+      "channel": "Website",
+      "status": "delivered",
+      "promised_delivery_days": 4,
+      "actual_delivery_days": 6,
+      "delivery_late": true,
+      "items": [
+        {
+          "product_id": "PR04",
+          "product_name": "USB-C Hub",
+          "category": "Electronics",
+          "quantity": 1,
+          "unit_price": 1499
+        }
+      ],
+      "order_revenue": 1499
+    },
+    {
+      "_id": "ORD024",
+      "customer_id": "C012",
+      "order_date": "2026-01-24T00:00:00.000Z",
+      "region": "East",
+      "channel": "Mobile App",
+      "status": "delivered",
+      "promised_delivery_days": 5,
+      "actual_delivery_days": 4,
+      "delivery_late": false,
+      "items": [
+        {
+          "product_id": "PR03",
+          "product_name": "Steel Bottle",
+          "category": "Home & Living",
+          "quantity": 1,
+          "unit_price": 499
+        }
+      ],
+      "order_revenue": 499
+    },
+    {
+      "_id": "ORD025",
+      "customer_id": "C001",
+      "order_date": "2026-01-25T00:00:00.000Z",
+      "region": "East",
+      "channel": "Website",
+      "status": "delivered",
+      "promised_delivery_days": 3,
+      "actual_delivery_days": 4,
+      "delivery_late": true,
+      "items": [
+        {
+          "product_id": "PR03",
+          "product_name": "Steel Bottle",
+          "category": "Home & Living",
+          "quantity": 2,
+          "unit_price": 499
+        }
+      ],
+      "order_revenue": 998
+    },
+    {
+      "_id": "ORD026",
+      "customer_id": "C002",
+      "order_date": "2026-01-26T00:00:00.000Z",
+      "region": "South",
+      "channel": "Mobile App",
+      "status": "delivered",
+      "promised_delivery_days": 4,
+      "actual_delivery_days": 3,
+      "delivery_late": false,
+      "items": [
+        {
+          "product_id": "PR02",
+          "product_name": "Notebook Set",
+          "category": "Stationery",
+          "quantity": 1,
+          "unit_price": 249
+        }
+      ],
+      "order_revenue": 249
+    },
+    {
+      "_id": "ORD027",
+      "customer_id": "C003",
+      "order_date": "2026-01-27T00:00:00.000Z",
+      "region": "North",
+      "channel": "Website",
+      "status": "delivered",
+      "promised_delivery_days": 5,
+      "actual_delivery_days": 5,
+      "delivery_late": false,
+      "items": [
+        {
+          "product_id": "PR01",
+          "product_name": "Wireless Mouse",
+          "category": "Electronics",
+          "quantity": 1,
+          "unit_price": 799
+        }
+      ],
+      "order_revenue": 799
+    },
+    {
+      "_id": "ORD028",
+      "customer_id": "C004",
+      "order_date": "2026-01-28T00:00:00.000Z",
+      "region": "West",
+      "channel": "Mobile App",
+      "status": "delivered",
+      "promised_delivery_days": 3,
+      "actual_delivery_days": 4,
+      "delivery_late": true,
+      "items": [
+        {
+          "product_id": "PR01",
+          "product_name": "Wireless Mouse",
+          "category": "Electronics",
+          "quantity": 1,
+          "unit_price": 799
+        }
+      ],
+      "order_revenue": 799
+    },
+    {
+      "_id": "ORD029",
+      "customer_id": "C005",
+      "order_date": "2026-01-29T00:00:00.000Z",
+      "region": "West",
+      "channel": "Website",
+      "status": "delivered",
+      "promised_delivery_days": 4,
+      "actual_delivery_days": 4,
+      "delivery_late": false,
+      "items": [
+        {
+          "product_id": "PR06",
+          "product_name": "Exam Planner",
+          "category": "Stationery",
+          "quantity": 2,
+          "unit_price": 199
+        }
+      ],
+      "order_revenue": 398
+    },
+    {
+      "_id": "ORD030",
+      "customer_id": "C006",
+      "order_date": "2026-01-30T00:00:00.000Z",
+      "region": "East",
+      "channel": "Mobile App",
+      "status": "delivered",
+      "promised_delivery_days": 5,
+      "actual_delivery_days": 4,
+      "delivery_late": false,
+      "items": [
+        {
+          "product_id": "PR05",
+          "product_name": "Desk Organizer",
+          "category": "Home & Living",
+          "quantity": 1,
+          "unit_price": 599
+        }
+      ],
+      "order_revenue": 599
+    },
+    {
+      "_id": "ORD031",
+      "customer_id": "C007",
+      "order_date": "2026-01-31T00:00:00.000Z",
+      "region": "South",
+      "channel": "Website",
+      "status": "delivered",
+      "promised_delivery_days": 3,
+      "actual_delivery_days": 4,
+      "delivery_late": true,
+      "items": [
+        {
+          "product_id": "PR05",
+          "product_name": "Desk Organizer",
+          "category": "Home & Living",
+          "quantity": 1,
+          "unit_price": 599
+        }
+      ],
+      "order_revenue": 599
+    },
+    {
+      "_id": "ORD032",
+      "customer_id": "C008",
+      "order_date": "2026-02-01T00:00:00.000Z",
+      "region": "North",
+      "channel": "Mobile App",
+      "status": "delivered",
+      "promised_delivery_days": 4,
+      "actual_delivery_days": 3,
+      "delivery_late": false,
+      "items": [
+        {
+          "product_id": "PR04",
+          "product_name": "USB-C Hub",
+          "category": "Electronics",
+          "quantity": 1,
+          "unit_price": 1499
+        }
+      ],
+      "order_revenue": 1499
+    }
+  ]
+}
