@@ -3,14 +3,15 @@
 **Submitted by:** Vanshika Gupta  
 **Roll Number:** 075051
 
-This repository contains two separate individual assignment folders, following the BDMA assignment instructions.
+This repository contains two separate individual assignments, organised according to the course submission instructions.
 
 - [Assignment 1 — MongoDB Basics & Data Preparation](assignment1/README.md)
-- [Assignment 2 — Two Business Problems Analysed with Queries](assignment2/README.md)
+- [Assignment 2 — Two Business Problems, Analysed With Queries](assignment2/README.md)
 
-Each assignment uses a different dataset. See each folder's README for setup, reproducibility, scope and limitations.
+Each assignment uses a different dataset. Run instructions, data definitions, validation records, queries and results are kept in the relevant folder. Root-level files from the initial project are retained for reference; the organised submission copies are inside the assignment folders.
 
-## Repository hygiene
-- No database credentials or connection strings are included.
-- Synthetic records are explicitly labelled.
-- AI-use disclosure: **[Student to complete and confirm before submission.]**
+## AI-use disclosure
+[Student to complete: name the AI assistant(s) used and briefly describe the assistance received. This section is intentionally left for the student.]
+
+## Security
+Do not commit passwords, Atlas connection strings, API keys or private customer data. All datasets in this repository are synthetic.
