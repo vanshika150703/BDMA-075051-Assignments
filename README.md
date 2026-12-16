@@ -1,24 +1,16 @@
-# Campus Food Delivery System (MongoDB Assignment)
+# BDMA Individual Assignments
 
 **Submitted by:** Vanshika Gupta  
 **Roll Number:** 075051
 
-A MongoDB mini-project modelling a campus food delivery platform. It demonstrates document design, collections, relationships, embedding vs referencing, data validation, and practical queries.
+This repository contains two separate individual assignment folders, following the BDMA assignment instructions.
 
-## Scenario
-Students order food from campus-area restaurants. The system stores student profiles, restaurants, menu items, orders, and payment records.
+- [Assignment 1 — MongoDB Basics & Data Preparation](assignment1/README.md)
+- [Assignment 2 — Two Business Problems Analysed with Queries](assignment2/README.md)
 
-## Collections
-- `students` — student details and campus contact information
-- `restaurants` — restaurant profiles
-- `menu_items` — items offered by restaurants
-- `orders` — order header, ordered-item snapshots, status and totals
-- `payments` — payment transactions linked to orders
+Each assignment uses a different dataset. See each folder's README for setup, reproducibility, scope and limitations.
 
-## Run
-1. Install MongoDB Community Server and MongoDB Shell (`mongosh`).
-2. Open a terminal in this repository.
-3. Run: `mongosh < mongodb/setup.js`
-4. Use the sample queries in `mongodb/queries.js`.
-
-All records are synthetic and created for academic demonstration only. No real student or payment information is used.
+## Repository hygiene
+- No database credentials or connection strings are included.
+- Synthetic records are explicitly labelled.
+- AI-use disclosure: **[Student to complete and confirm before submission.]**
