@@ -1,5 +1,8 @@
 # Campus Food Delivery System (MongoDB Assignment)
 
+**Submitted by:** Vanshika Gupta  
+**Roll Number:** 075051
+
 A MongoDB mini-project modelling a campus food delivery platform. It demonstrates document design, collections, relationships, embedding vs referencing, data validation, and practical queries.
 
 ## Scenario
