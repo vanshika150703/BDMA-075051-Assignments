@@ -1,21 +1,22 @@
-# Assignment 2 Data Dictionary
+# Assignment 2 — Data Dictionary
 
-Collection: `orders`. One document = one placed order. Dates use ISO `YYYY-MM-DD`; money is Indian rupees (INR); durations are whole days.
-
-| Field | Type | Meaning | Allowed values / range | Missing allowed? |
+| Field | Type | Meaning / unit | Allowed values / validation | Missing allowed? |
 |---|---|---|---|---|
-| order_id | String | Unique order key | EC0001–EC0096 | No |
-| order_date | Date (ISO string in source) | Order date | 2026-01-01 through 2026-03-31 | No |
-| city | String | Delivery city | Delhi, Noida, Ghaziabad, Gurugram, Faridabad, Meerut | No |
-| channel | String | Sales channel | Website, Mobile App, Marketplace | No |
-| customer_segment | String | Customer group | New, Returning, Loyal | No |
-| category | String | Product category | Electronics, Fashion, Home, Beauty | No |
-| units | Integer | Units in order | 1–4 | No |
-| order_value_inr | Number | Gross order value in INR | Positive | No |
-| promised_delivery_days | Integer | Promised delivery duration | 2–4 | No |
-| actual_delivery_days | Integer | Actual delivery duration | 1–5 | No |
-| delivery_status | String | SLA outcome | On time, Late | No |
-| returned | Boolean | Whether order was returned | true / false | No |
-| payment_method | String | Payment mode | UPI, Card, COD, Net banking | No |
-
-All fields are populated in this synthetic dataset. Null is not an accepted value for required fields. `order_id` is the business key; MongoDB also assigns an ObjectId as `_id`.
+| customers._id | String | Customer key | Unique C-prefixed ID | No |
+| customers.customer_name | String | Fictional customer label | Non-empty | No |
+| customers.signup_date | Date string | Signup date | ISO date | No |
+| products._id | String | Product key | Unique PR-prefixed ID | No |
+| products.name | String | Product name | Non-empty | No |
+| products.category | String | Product category | Electronics, Stationery, Home & Living | No |
+| products.unit_price | Number | Unit selling price, INR | Non-negative | No |
+| orders._id | String | Order key | Unique ORD-prefixed ID | No |
+| orders.customer_id | String | Customer reference | Must match customers._id | No |
+| orders.order_date | ISO date string / BSON Date | Order date | Valid date | No |
+| orders.region | String | Delivery region | North, South, East, West | No |
+| orders.channel | String | Order channel | Website, Mobile App | No |
+| orders.status | String | Order state | delivered in this sample | No |
+| orders.promised_delivery_days | Integer | Promised lead time, days | Positive integer | No |
+| orders.actual_delivery_days | Integer | Actual lead time, days | Positive integer | No |
+| orders.delivery_late | Boolean | Actual exceeds promised | Must agree with day fields | No |
+| orders.items | Array[Object] | Embedded purchase line | Product reference valid; quantity positive; unit_price non-negative | No |
+| orders.order_revenue | Number | Order sales value, INR | Sum(quantity × unit_price) | No |
