@@ -1,32 +1,29 @@
-# Assignment 2 — Two Business Problems Analysed with MongoDB
+# Assignment 2 — Two Business Problems, Analysed With MongoDB
 
 **Submitted by:** Vanshika Gupta  
 **Roll Number:** 075051
 
-## Dataset and scope
-This assignment uses a different dataset from Assignment 1: 96 original, synthetic e-commerce order records covering 1 January–31 March 2026. One document represents one placed order. The data was authored deterministically for this assignment; it is not scraped, purchased, or copied from a third party. All customers, orders and values are fictional. There are no external usage restrictions; do not describe the data as real market evidence.
+This assignment uses a different dataset from Assignment 1: an original synthetic online-retail dataset with 12 customers, 6 products and 32 orders, covering 2026-01-01 to 2026-02-01. One document represents one fictional completed order.
 
-## Business problem 1 — Where is delivery reliability weakest?
-- **Stakeholder:** Head of fulfilment.
-- **Decision:** Which city should receive operational investigation and delivery-capacity improvement first?
-- **Population/period:** All 96 placed orders in the dataset, January–March 2026; city-level groups with at least 10 orders are ranked.
-- **Metric:** On-time delivery rate = on-time orders / all orders in the city × 100. Average delivery time is a supporting measure.
-- **Why this data answers it:** city, delivery status, promised days and actual delivery days are recorded for every order.
+## Business questions
+1. Where should fulfilment operations investigate delivery delays? The metric is late orders divided by all orders in each region.
+2. Which product categories contribute most sales revenue? Revenue is sum(quantity × unit_price), in INR.
 
-## Business problem 2 — Which product categories have the highest return burden?
-- **Stakeholder:** Category manager.
-- **Decision:** Which category should be investigated first for product quality, sizing or listing-information improvements?
-- **Population/period:** All 96 placed orders, January–March 2026.
-- **Metric:** Return rate = returned orders / all orders in category × 100. Order count and gross order value are shown as context.
-- **Why this data answers it:** category, returned flag and order value are present for every order.
+## Provenance and licence
+The data is generated specifically for this assignment; it is not copied, scraped or purchased from a third party. All customer and transaction records are fictional. No external licence applies. Do not present these records as real market observations.
 
-## Run the analysis
-1. Install MongoDB Server and mongosh.
-2. From this folder run `mongosh < queries/load_dataset.js`.
-3. Run `mongosh < queries/analysis.js`.
-4. Compare output with `results/verified_results.json`.
+## Files
+- dataset/online_retail_orders.json — dataset source.
+- setup.js — reproducible loader.
+- queries.js — two aggregation pipelines and revenue reconciliation.
+- BUSINESS_PROBLEMS.md — stakeholders, decisions, population, metrics and limitations.
+- DATA_DICTIONARY.md — field definitions and validation rules.
+- CLEANING_LOG.md — data quality checks and counts.
+- RESULTS.md — output tables, interpretations and recommendations.
 
-The load script drops and recreates only `bdma_assignment2`; do not run it if that database contains work you need.
-
-## Validation and limitations
-See `DATA_DICTIONARY.md`, `CLEANING_LOG.md`, and `results/verified_results.json`. The dataset is synthetic and small. Findings illustrate query logic only and cannot establish actual customer behaviour or causal effects. City/category differences may be influenced by the deterministic generation design.
+## Run from repository root
+```bash
+mongosh < assignment2/setup.js
+mongosh < assignment2/queries.js
+```
+The loader drops and recreates only bdma_assignment2.
