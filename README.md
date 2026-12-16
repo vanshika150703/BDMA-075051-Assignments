@@ -11,7 +11,7 @@ This repository contains two separate individual assignments, organised accordin
 Each assignment uses a different dataset. Run instructions, data definitions, validation records, queries and results are kept in the relevant folder. Root-level files from the initial project are retained for reference; the organised submission copies are inside the assignment folders.
 
 ## AI-use disclosure
-[Student to complete: name the AI assistant(s) used and briefly describe the assistance received. This section is intentionally left for the student.]
+AI tools were used as a supporting resource during this assignment for assistance with MongoDB query development, code structuring, data dictionary preparation, and validation procedures.
 
 ## Security
 Do not commit passwords, Atlas connection strings, API keys or private customer data. All datasets in this repository are synthetic.
