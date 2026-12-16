@@ -1,22 +1,26 @@
-# Data Cleaning and Validation Log
+# Assignment 1 Cleaning and Validation Log
 
-## Data source
-All sample records in this project are synthetic and authored for demonstration. No external personal data is used.
+## Source and scope
+Original synthetic campus food-delivery records authored for this assignment. The standalone JSON dataset contains 19 documents across five collections. `mongodb/setup.js` loads the same logical records into MongoDB using explicit string IDs so that identifiers match the JSON source and references are consistent.
 
-## Rules applied in the model
-1. Trim whitespace from names and text fields.
-2. Store email addresses in lower-case and enforce uniqueness.
-3. Treat phone numbers as strings to preserve leading digits and formatting.
-4. Store prices and totals as numeric values in INR.
-5. Reject negative prices, fees and payment amounts.
-6. Restrict restaurant ratings to the inclusive range 0–5.
-7. Restrict order status to placed, preparing, delivered or cancelled.
-8. Check that each order's student and restaurant references exist.
-9. Preserve item name and unit price in the order's embedded item snapshot.
-10. Calculate order total as subtotal plus delivery fee.
+## Validation checks
+The provided source has 3 students, 3 restaurants, 5 menu items, 4 orders and 4 payments (19 documents total).
+- Unique IDs: all identifiers are unique within their collection.
+- Required fields: all sample records contain required fields.
+- Types: dates are converted to BSON Date; prices, totals, quantities and ratings are numeric; flags are Boolean.
+- Ranges: prices, fees and payments are non-negative; quantities are positive; ratings are between 0 and 5.
+- Categories/statuses: values follow the allowed lists in DATA_DICTIONARY.md.
+- References: every menu item's restaurant exists; every order's student and restaurant exist; every order line's menu item exists; every payment's order exists.
+- Arithmetic: each order subtotal equals the sum of quantity × unit price; total equals subtotal + delivery fee.
 
-## Validation outcome
-The MongoDB setup script inserts only records that conform to the stated model. The provided sample dataset is intentionally clean; therefore, no invalid sample rows are silently discarded. If a future import contains invalid values, it should be quarantined for review rather than silently corrected.
+## Before/after evidence
+| Collection | Source records | Loaded records | Rejected | Reason |
+|---|---:|---:|---:|---|
+| students | 3 | 3 | 0 | No invalid records in authored sample |
+| restaurants | 3 | 3 | 0 | No invalid records in authored sample |
+| menu_items | 5 | 5 | 0 | No invalid records in authored sample |
+| orders | 4 | 4 | 0 | No invalid records in authored sample |
+| payments | 4 | 4 | 0 | No invalid records in authored sample |
+| **Total** | **19** | **19** | **0** | **No records removed or silently altered** |
 
-## Reproducibility
-Run `mongosh < mongodb/setup.js` to recreate the demonstration database. The script drops and recreates only the `campus_food_delivery` database, so do not run it against a database containing important data.
+The dataset is intentionally clean. The log records checks performed and outcomes; it does not invent data-quality defects.
