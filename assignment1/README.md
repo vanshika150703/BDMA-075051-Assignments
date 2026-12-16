@@ -24,3 +24,6 @@ mongosh < assignment1/mongodb/queries.js
 mongosh < assignment1/VALIDATION_CHECKS.js
 ```
 The setup script drops and recreates only campus_food_delivery. Run only when you are comfortable replacing that assignment database.
+
+## AI-use disclosure
+[Student to complete this statement before submission, as required by the course policy.]
