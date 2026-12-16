@@ -1,5 +1,8 @@
 # Campus Food Delivery System — Project Report
 
+**Submitted by:** Vanshika Gupta  
+**Roll Number:** 075051
+
 ## 1. Problem statement
 Campus students need a convenient way to order meals from nearby food outlets. The database must represent students, restaurants, menus, orders and payments while supporting common operational questions such as order history, restaurant sales and popular menu items.
 
